@@ -1,8 +1,5 @@
 - 👋 Hi, I’m @NatHug
-- 👀 I’m interested in programming
-- 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on nothing since looking at my level, I would only be a bother
-- 📫 How to reach me : I have no idea
+- 🌱 I’m currently learning C#, SQL, Cybersecurity and Cloud 
 
 <!---
 NatHug/NatHug is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
