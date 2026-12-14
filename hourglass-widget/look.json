@@ -1,0 +1,60 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "an hourglass that flips by itself every 60 seconds, sand running down, time left to the next flip",
+  "asked": "Liquid Glass style, animated hourglass",
+  "theme": false,
+  "build": "tea",
+  "ownLook": true,
+  "things": ["hourglass", "glass bulbs", "sand stream", "sand pile", "glass end plates", "minute marks"],
+  "ideas": [
+    {
+      "name": "Liquid glass hourglass",
+      "body": "a translucent glass hourglass with frosted end plates and thin bright edges, amber sand, on a deep blue to teal mesh",
+      "holds": "sand in the top bulb is the time left in the minute, the glass turns over at each flip, live countdown beside it",
+      "detail": "no wood, no shadows, no glow",
+      "own": false,
+      "ground": "#123A8C #0E5C7A #1B2F73 #FFC15A / dark #081A3F",
+      "type": "rounded",
+      "rows": "the minutes of the hour as dots that fill flip by flip",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Frosted pane",
+      "body": "one large frosted glass pane across the widget, the hourglass outline etched in white, sand in amber",
+      "holds": "the pane shows the countdown, the sand level the share of the minute",
+      "detail": "no frame, no plates",
+      "own": false,
+      "ground": "#2B5FD9 #5AA9E6 #FFFFFF #FFB547 / dark #0D1E45",
+      "type": "rounded",
+      "rows": "flips as a thin row of ticks",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Dune minute",
+      "body": "a band of sand along the bottom that rises during the minute, the hourglass small above it",
+      "holds": "band height is the seconds gone",
+      "detail": "no sun, no desert scene",
+      "own": true,
+      "ground": "#F6E7C8 #E0A84E #4A3415 / dark #1E160A",
+      "type": "rounded",
+      "rows": "minutes of the hour as small grains",
+      "fit": 3,
+      "calm": false
+    },
+    {
+      "name": "Plain minute",
+      "body": "white card, ink hourglass outline, amber sand, big countdown",
+      "holds": "the countdown leads, the sand shows the share",
+      "detail": "no glass effects",
+      "own": false,
+      "ground": "#FFFFFF #1C1C1E #E8A33D #E5E5EA / dark #1C1C1E",
+      "type": "default",
+      "rows": "minutes as dots",
+      "fit": 3,
+      "calm": true
+    }
+  ]
+}
