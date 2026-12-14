@@ -1,0 +1,59 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "glasses of water drunk today against a goal of 8, add one, undo, the week behind",
+  "asked": "",
+  "theme": false,
+  "build": "water",
+  "things": ["drinking glass", "water bottle with measure marks", "water drop", "tide gauge", "rain gauge cylinder", "ice cube"],
+  "ideas": [
+    {
+      "name": "Rising glass",
+      "body": "a tall flat glass shape, water inside rises with each glass, deep blue water on a pale sky ground",
+      "holds": "water height is the share of the goal, the big number beside it is the count",
+      "detail": "no rim shine, no bubbles, no straw",
+      "own": true,
+      "ground": "#EAF4FB #1B74C9 #0F2A44 #9CC9EE / dark #0B1726",
+      "type": "rounded",
+      "rows": "7 day bars under the hero, today highlighted",
+      "fit": 5,
+      "calm": false
+    },
+    {
+      "name": "Tide fill",
+      "body": "the whole widget is the vessel, a blue band with a soft wave rises from the bottom",
+      "holds": "band height is the share of the goal, count sits top left",
+      "detail": "no fish, no boats, no gradient glow",
+      "own": true,
+      "ground": "#F2F8FD #2E8BE6 #0B3B66 / dark #08121E",
+      "type": "rounded",
+      "rows": "week as small marks along the top edge",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Rain gauge",
+      "body": "a narrow measuring cylinder at the right with 8 tick marks, level line at the count",
+      "holds": "ticks are glasses, filled ticks are drunk, number left",
+      "detail": "no numbers on every tick, no glass shine",
+      "own": true,
+      "ground": "#FFFFFF #0E6FB8 #1D2B36 #CFE3F3 / dark #101820",
+      "type": "default",
+      "rows": "day rows with a short bar each",
+      "fit": 4,
+      "calm": false
+    },
+    {
+      "name": "Plain count",
+      "body": "white card, ink number, a row of 8 dots in blue for the glasses",
+      "holds": "filled dots are glasses drunk, the number leads",
+      "detail": "no object, no drawing",
+      "own": false,
+      "ground": "#FFFFFF #1C1C1E #2F7FD8 #E5E5EA / dark #1C1C1E",
+      "type": "default",
+      "rows": "week as bars on one base line",
+      "fit": 4,
+      "calm": true
+    }
+  ]
+}
